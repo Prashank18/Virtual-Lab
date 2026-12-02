@@ -66,6 +66,21 @@ Requirements: Node.js with npm, and Python 3.10 or newer.
 
 The backend creates its SQLite database locally when it starts. Local database files, logs, virtual environments, and build output are excluded from Git.
 
+## Android APK
+
+The Android app wraps the same Vite frontend in a Capacitor WebView. Pushes to `main` build a debug APK in GitHub Actions; each successful build is attached to a prerelease named **Fieldwork Android APK**. The APK is also available as an artifact on the workflow run.
+
+To build locally on Windows, install Node.js 22 or newer, npm 12, JDK 21, and Android Studio with its Android SDK, then run:
+
+```powershell
+npm ci
+npm run android:sync
+cd android
+.\gradlew.bat assembleDebug
+```
+
+The installable debug APK is written to `android/app/build/outputs/apk/debug/app-debug.apk`. It is signed with the debug key and is intended for testing, not Play Store distribution. Simulations and practice features run in the app; sign-in, account sync, and AI assistance need the FastAPI backend to be hosted at a URL reachable by the device.
+
 ## Optional AI assistant
 
 To enable assistant responses, set `OPENAI_API_KEY` in the backend terminal before starting the API. You can optionally set `OPENAI_MODEL` to a model enabled for your API account.

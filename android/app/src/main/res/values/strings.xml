@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Fieldwork Virtual Lab</string>
+    <string name="title_activity_main">Fieldwork Virtual Lab</string>
+    <string name="package_name">com.prashank18.virtuallab</string>
+    <string name="custom_url_scheme">com.prashank18.virtuallab</string>
+</resources>

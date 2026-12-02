@@ -1,0 +1,6 @@
+{
+  "appId": "com.prashank18.virtuallab",
+  "appName": "Fieldwork Virtual Lab",
+  "webDir": "dist",
+  "androidScheme": "https"
+}

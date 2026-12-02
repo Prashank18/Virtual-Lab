@@ -14,3 +14,10 @@ __pycache__/
 .pytest_cache/
 .DS_Store
 Thumbs.db
+.gradle/
+android/.gradle/
+android/local.properties
+android/**/build/
+android/app/src/main/assets/public/
+*.jks
+*.keystore
